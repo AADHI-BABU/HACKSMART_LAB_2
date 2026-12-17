@@ -1,0 +1,20 @@
+=== HackSmarter Arasaka Lab - Complete Report ===
+
+Root Flag: fcf1dd0f08d1068a2f151fd2ec5ecf05
+
+=== Credentials ===
+faraday : hacksmarter123 (starting)
+alt.svc : babygirl1 (Kerberoast)
+Yorinobu : NT hash 5d21eb21b243284ed2cd8d04ac187c0f (Shadow Credentials)
+Soulkiller.svc : NT hash f4ab68f27303bcb4024650d8fc5f973a (Shadow Credentials)
+the_emperor : NT hash d87640b0d83dc7f90f5f30bd6789b133 (ESC1 - Domain Admin)
+
+=== Attack Chain ===
+1. Initial Access: faraday:hacksmarter123
+2. Kerberoasting alt.svc -> babygirl1
+3. alt.svc GenericAll on Yorinobu -> Shadow Credentials -> Yorinobu NT hash
+4. Yorinobu GenericWrite on Soulkiller.svc -> Shadow Credentials -> Soulkiller.svc NT hash
+5. Soulkiller.svc ESC1 on AI_Takeover template -> the_emperor (Domain Admin) NT hash
+6. Evil-WinRM as the_emperor -> root flag
+
+=== Lab Complete ===

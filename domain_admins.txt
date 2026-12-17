@@ -1,0 +1,31 @@
+# extended LDIF
+#
+# LDAPv3
+# base <DC=hacksmarter,DC=local> with scope subtree
+# filter: (&(objectClass=group)(cn=Domain Admins))
+# requesting: member 
+#
+
+# Domain Admins, Users, hacksmarter.local
+dn: CN=Domain Admins,CN=Users,DC=hacksmarter,DC=local
+member: CN=Saburo Arasaka,CN=Users,DC=hacksmarter,DC=local
+member: CN=Administrator,CN=Users,DC=hacksmarter,DC=local
+
+# search reference
+ref: ldap://ForestDnsZones.hacksmarter.local/DC=ForestDnsZones,DC=hacksmarter,
+ DC=local
+
+# search reference
+ref: ldap://DomainDnsZones.hacksmarter.local/DC=DomainDnsZones,DC=hacksmarter,
+ DC=local
+
+# search reference
+ref: ldap://hacksmarter.local/CN=Configuration,DC=hacksmarter,DC=local
+
+# search result
+search: 2
+result: 0 Success
+
+# numResponses: 5
+# numEntries: 1
+# numReferences: 3

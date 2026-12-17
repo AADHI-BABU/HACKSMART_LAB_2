@@ -1,0 +1,58 @@
+hashcat (v8.0.0) starting
+
+Initializing bridges. Please be patient...Initialized bridgesInitializing backend runtimes. Please be patient...Initialized backend runtimesInitializing backend devices. Please be patient...Initialized backend devicesOpenCL API (OpenCL 3.0 PoCL 7.1+debian  Linux, None+Asserts, RELOC, SPIR-V, LLVM 21.1.8, SLEEF, DISTRO, POCL_DEBUG) - Platform #1 [The pocl project]
+====================================================================================================================================================
+* Device #01: cpu-haswell-AMD Ryzen 5 5600H with Radeon Graphics, 1554/3173 MB (1586 MB allocatable), 12MCU
+
+Minimum password length supported by kernel: 0
+Maximum password length supported by kernel: 256
+Minimum salt length supported by kernel: 0
+Maximum salt length supported by kernel: 256
+
+Counting lines in kerberoast.txt. Please be patient...Counted lines in kerberoast.txtParsed Hashes: 1/1 (100.00%)Parsed Hashes: 1/1 (100.00%)Sorting hashes. Please be patient...Sorted hashesRemoving duplicate hashes. Please be patient...Removed duplicate hashesSorting salts. Please be patient...Sorted saltsComparing hashes with potfile entries. Please be patient...Compared hashes with potfile entriesGenerating bitmap tables...Generated bitmap tablesInitializing feed plugin wordlist. Please be patient...Initialized feed plugin wordlistDictionary cache hit:
+* Filename..: /home/aadhibabu/SecLists/Passwords/Leaked-Databases/rockyou.txt
+* Passwords.: 14344391
+* Bytes.....: 139921497
+
+Hashes: 1 digests; 1 unique digests, 1 unique salts
+Bitmaps: 16 bits, 65536 entries, 0x0000ffff mask, 262144 bytes
+Rules: 1
+
+Optimizers applied:
+* Zero-Byte
+* Not-Iterated
+* Single-Hash
+* Single-Salt
+
+ATTENTION! Pure (unoptimized) backend kernels selected.
+Pure kernels can crack longer passwords, but drastically reduce performance.
+If you want to switch to optimized kernels, append -O to your commandline.
+See the above message to find out about the exact limits.
+
+Watchdog: Temperature abort trigger disabled.
+
+Initializing bridge salts. Please be patient...Initialized bridge saltsInitializing device kernels and memory. Please be patient...Initializing backend runtime for device #1. Please be patient...Initialized backend runtime for device #1Host memory allocated for this attack: 518 MB (2010 MB free)
+
+Initialized device kernels and memoryStarting self-test. Please be patient...Finished self-testStarting autotune. Please be patient...Finished autotune                                                                                      [s]tatus [p]ause [r]ewind [a]dvance [b]ypass [c]heckpoint [f]inish [q]uit =>                                                                                       $krb5tgs$23$*alt.svc$HACKSMARTER.LOCAL$hacksmarter.local\alt.svc*$d572b5bea625f56d30bff0310eab4516$574791bb6fa7c2f8071eb2ddfd79c8c98025bd0a7ddc4c1676b2fe5e294350284331b870811dcf6c63e822e3d25c557b10c6e961b61f1e3dab6d2a4754e625fd3ff31b0595207d8529b7f0fe3d64554b434675e46bd64f1b78bfcce9dc03b0e622c70e82d0522f1b6136c43b41f4ac106b8d0a979325daba55c766a8c8e41228b239a8bd3063052cd001c303211c4a536c067c5fb1094749eb420406c10c8889271808f56b11b98d7515529575cee549fea5a4c87e471defd5a6c4dbb6fa10687ddb14c2d99e654abce68511460150cfd3fa7ad31b6504ae13b2ee99a71ac29dba37b0861d7f805e7d22887d226b13be4066d80f0f062bb55219a0e5e8f1efa0d1f1cbf4d4dd80100999f4e60151ffdb7af03a51cdad53d0a3bd3e3176ec758cb7aaaddf0a9d69f72e6a0b513f5e9b2833f6034076e39390645ac35239ddc6428fbe83c5dabf10b44480200afdec78354f41d1a19014f8d98e31858bfb38f29ac7f9ee87e263a9160a64127ea90a62f7d8504326ff8d377862ea925fd7c4e2e6499fa861040efa18168c1c07052250967834bd3cc96a1da9a1cae5def23df70e47b7073c2adbcb55e973235506d8f06ab7f74970984716ada988b90cf98242e396378a23d3c91fa6891e0f1c8e427f59207968597412bb25ecca255b2e74b069e1328c9f2be1ff1956fbdea0c07f111adfc249739013f8c1458a9ce7c42c3dd9b8c6f5ae31c586fae0cae03a9dcd041e1aa62a5c733edeef2826f7866f9420fe0c2cf703c4cfc972e398bc771ec9bf8febf7787958fd79fdb49870cddc005b4aafe482e7056acf407f85924742a47ca0183f32ccc304ddb65f1166ce4da2fd9a32e07b8e85659ad6e0db848c71d68ba231380d23e9f4dbc071002002cfa8edd939b9065de06172cc5d04aaf1902dba2962df34bc064f2f2b8609d0b76880801c54be171c8465d55b02ed8282496871bc98e46ef9de14460a117e1c6bcfbfe34a4172f81699d19bfb8e7f9b3de911634480f9dfa2c952ae3e1edc00105837df3584afe5ac955f560fe6ca61cbd2a350b67ae37963f654d76b8fccca5f732946f15d9b455c98fb68ae2590d304a3df400df604fba885f744061f6ffe2e4a0c38f0409b5ff6b72e19a976bb6818614973dcdc41cec4ee0d8b32be4060138183608b8a3b25dd57a72eee818cf3b286423c49b5e36963da6cab594c8242ab3f9e7ed994184f6aa08c3040706aebedb74a0afb0c667ef38a1766eff9fa1ae30917cc98d1336bb10482eb5b73b12ba5d9345ffa6b8a70fbb3d5af0622ad2576125be201c633e2c20844949321b413abf7191f31243117d71b19d57d980fd7b5f8b30891de8f70dcfcfb85fcfef494c2161b391f48528f6daa792170c8298432764d3e65603acffd6e781523a1e8b415b5b07dacddca750f1d5eabd513ae47f3728c54c74df092c37666f18a1c88fe36c31a31edc71248f4a33a44fbb0f6f20cb2ab0181d41f0f5ac849e14b08574f1cb1831e6a5982fca7c95234562ad5907f403d77e23ddef9d42512720c7a:babygirl1
+                                                                                      
+Session..........: hashcat
+Status...........: Cracked
+Hash.Mode........: 13100 (Kerberos 5, etype 23, TGS-REP)
+Hash.Target......: $krb5tgs$23$*alt.svc$HACKSMARTER.LOCAL$hacksmarter....720c7a
+Time.Started.....: Thu Dec 17 16:55:24 2026 (0 secs)
+Time.Estimated...: Thu Dec 17 16:55:24 2026 (0 secs)
+Kernel.Feature...: Pure Kernel (password length 0-256 bytes)
+Guess.Base.......: Feed (/home/aadhibabu/SecLists/Passwords/Leaked-Databases/rockyou.txt)
+Guess.Queue......: 1/1 (100.00%)
+Speed.#01........:   303.8 kH/s (2.35ms) @ Accel:1024 Loops:1 Thr:1 Vec:8
+Recovered........: 1/1 (100.00%) Digests (total), 1/1 (100.00%) Digests (new)
+Progress.........: 12288/14344391 (0.09%)
+Rejected.........: 0/12288 (0.00%)
+Restore.Point....: 0/14344391 (0.00%)
+Restore.Sub......: #01:0/0
+Candidate.Engine.: Host Generator + PCIe
+Candidates.#01...: 123456 -> havana
+Hardware.Mon.#01.: Temp: 49c Util:  4%
+
+Started: Thu Dec 17 16:55:19 2026
+Stopped: Thu Dec 17 16:55:24 2026

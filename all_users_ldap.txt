@@ -1,0 +1,129 @@
+# extended LDIF
+#
+# LDAPv3
+# base <DC=hacksmarter,DC=local> with scope subtree
+# filter: (objectClass=user)
+# requesting: sAMAccountName cn description memberOf 
+#
+
+# Administrator, Users, hacksmarter.local
+dn: CN=Administrator,CN=Users,DC=hacksmarter,DC=local
+cn: Administrator
+description: Built-in account for administering the computer/domain
+memberOf: CN=Group Policy Creator Owners,CN=Users,DC=hacksmarter,DC=local
+memberOf: CN=Domain Admins,CN=Users,DC=hacksmarter,DC=local
+memberOf: CN=Enterprise Admins,CN=Users,DC=hacksmarter,DC=local
+memberOf: CN=Schema Admins,CN=Users,DC=hacksmarter,DC=local
+memberOf: CN=Administrators,CN=Builtin,DC=hacksmarter,DC=local
+sAMAccountName: Administrator
+
+# Guest, Users, hacksmarter.local
+dn: CN=Guest,CN=Users,DC=hacksmarter,DC=local
+cn: Guest
+description: Built-in account for guest access to the computer/domain
+memberOf: CN=Guests,CN=Builtin,DC=hacksmarter,DC=local
+sAMAccountName: Guest
+
+# DC01, Domain Controllers, hacksmarter.local
+dn: CN=DC01,OU=Domain Controllers,DC=hacksmarter,DC=local
+cn: DC01
+memberOf: CN=Pre-Windows 2000 Compatible Access,CN=Builtin,DC=hacksmarter,DC=l
+ ocal
+memberOf: CN=Cert Publishers,CN=Users,DC=hacksmarter,DC=local
+sAMAccountName: DC01$
+
+# krbtgt, Users, hacksmarter.local
+dn: CN=krbtgt,CN=Users,DC=hacksmarter,DC=local
+cn: krbtgt
+description: Key Distribution Center Service Account
+memberOf: CN=Denied RODC Password Replication Group,CN=Users,DC=hacksmarter,DC
+ =local
+sAMAccountName: krbtgt
+
+# Goro, Users, hacksmarter.local
+dn: CN=Goro,CN=Users,DC=hacksmarter,DC=local
+cn: Goro
+description: Loyal to a fault
+sAMAccountName: Goro
+
+# alt.svc, Users, hacksmarter.local
+dn: CN=alt.svc,CN=Users,DC=hacksmarter,DC=local
+cn: alt.svc
+description: Trapped for eternity
+sAMAccountName: alt.svc
+
+# Yorinobu, Users, hacksmarter.local
+dn: CN=Yorinobu,CN=Users,DC=hacksmarter,DC=local
+cn: Yorinobu
+memberOf: CN=Remote Management Users,CN=Builtin,DC=hacksmarter,DC=local
+memberOf: CN=Remote Desktop Users,CN=Builtin,DC=hacksmarter,DC=local
+sAMAccountName: Yorinobu
+
+# Hanako, Users, hacksmarter.local
+dn: CN=Hanako,CN=Users,DC=hacksmarter,DC=local
+cn: Hanako
+description: Waiting at embers
+sAMAccountName: Hanako
+
+# Faraday, Users, hacksmarter.local
+dn: CN=Faraday,CN=Users,DC=hacksmarter,DC=local
+cn: Faraday
+sAMAccountName: Faraday
+
+# Adam Smasher, Users, hacksmarter.local
+dn: CN=Adam Smasher,CN=Users,DC=hacksmarter,DC=local
+cn: Adam Smasher
+sAMAccountName: Smasher
+
+# Soulkiller.svc, Users, hacksmarter.local
+dn: CN=Soulkiller.svc,CN=Users,DC=hacksmarter,DC=local
+cn: Soulkiller.svc
+description: Certificate managment for soulkiller AI
+sAMAccountName: Soulkiller.svc
+
+# Hellman, Users, hacksmarter.local
+dn: CN=Hellman,CN=Users,DC=hacksmarter,DC=local
+cn: Hellman
+sAMAccountName: Hellman
+
+# Kei.svc, Users, hacksmarter.local
+dn: CN=Kei.svc,CN=Users,DC=hacksmarter,DC=local
+cn: Kei.svc
+description: Trapped for eternity
+sAMAccountName: kei.svc
+
+# Sliverhand.svc, Users, hacksmarter.local
+dn: CN=Sliverhand.svc,CN=Users,DC=hacksmarter,DC=local
+cn: Sliverhand.svc
+description: Trapped for eternity
+sAMAccountName: Silverhand.svc
+
+# Oda, Users, hacksmarter.local
+dn: CN=Oda,CN=Users,DC=hacksmarter,DC=local
+cn: Oda
+sAMAccountName: Oda
+
+# Saburo Arasaka, Users, hacksmarter.local
+dn: CN=Saburo Arasaka,CN=Users,DC=hacksmarter,DC=local
+cn: Saburo Arasaka
+memberOf: CN=Domain Admins,CN=Users,DC=hacksmarter,DC=local
+sAMAccountName: the_emperor
+
+# search reference
+ref: ldap://ForestDnsZones.hacksmarter.local/DC=ForestDnsZones,DC=hacksmarter,
+ DC=local
+
+# search reference
+ref: ldap://DomainDnsZones.hacksmarter.local/DC=DomainDnsZones,DC=hacksmarter,
+ DC=local
+
+# search reference
+ref: ldap://hacksmarter.local/CN=Configuration,DC=hacksmarter,DC=local
+
+# search result
+search: 2
+result: 0 Success
+
+# numResponses: 20
+# numEntries: 16
+# numReferences: 3

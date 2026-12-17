@@ -1,0 +1,66 @@
+# extended LDIF
+#
+# LDAPv3
+# base <DC=hacksmarter,DC=local> with scope subtree
+# filter: (sAMAccountName=alt.svc)
+# requesting: ALL
+#
+
+# alt.svc, Users, hacksmarter.local
+dn: CN=alt.svc,CN=Users,DC=hacksmarter,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: alt.svc
+sn: Cunningham
+description: Trapped for eternity
+givenName: Alt
+distinguishedName: CN=alt.svc,CN=Users,DC=hacksmarter,DC=local
+instanceType: 4
+whenCreated: 20250921025659.0Z
+whenChanged: 20261217112853.0Z
+displayName: Alt Cunningham
+uSNCreated: 12786
+uSNChanged: 41017
+name: alt.svc
+objectGUID:: kVSNmjZf80yexikPo4atsQ==
+userAccountControl: 66048
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+badPasswordTime: 0
+lastLogoff: 0
+lastLogon: 0
+pwdLastSet: 134029408628940500
+primaryGroupID: 513
+objectSid:: AQUAAAAAAAUVAAAAnocEvAKaH8cnOtajWQQAAA==
+accountExpires: 9223372036854775807
+logonCount: 0
+sAMAccountName: alt.svc
+sAMAccountType: 805306368
+userPrincipalName: alt.svc@hacksmarter.local
+servicePrincipalName: AI/blackwall.hacksmarter.local
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=hacksmarter,DC=local
+dSCorePropagationData: 16010101000000.0Z
+lastLogonTimestamp: 134419805333852763
+msDS-SupportedEncryptionTypes: 0
+
+# search reference
+ref: ldap://ForestDnsZones.hacksmarter.local/DC=ForestDnsZones,DC=hacksmarter,
+ DC=local
+
+# search reference
+ref: ldap://DomainDnsZones.hacksmarter.local/DC=DomainDnsZones,DC=hacksmarter,
+ DC=local
+
+# search reference
+ref: ldap://hacksmarter.local/CN=Configuration,DC=hacksmarter,DC=local
+
+# search result
+search: 2
+result: 0 Success
+
+# numResponses: 5
+# numEntries: 1
+# numReferences: 3

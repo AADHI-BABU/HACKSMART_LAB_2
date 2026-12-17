@@ -1,0 +1,28 @@
+SMB                      10.1.216.113    445    DC01             [*] Windows Server 2022 Build 20348 x64 (name:DC01) (domain:hacksmarter.local) (signing:True) (SMBv1:False) (Null Auth:True) (DC:True)
+SMB                      10.1.216.113    445    DC01             [+] hacksmarter.local\faraday:hacksmarter123 
+SMB                      10.1.216.113    445    DC01             [*] Enumerated shares
+SMB                      10.1.216.113    445    DC01             Share           Permissions     Type       Remark
+SMB                      10.1.216.113    445    DC01             -----           -----------     ----       ------
+SMB                      10.1.216.113    445    DC01             ADMIN$                          DISKTREE   Remote Admin
+SMB                      10.1.216.113    445    DC01             C$                              DISKTREE   Default share
+SMB                      10.1.216.113    445    DC01             IPC$            READ            IPC        Remote IPC
+SMB                      10.1.216.113    445    DC01             NETLOGON        READ            DISKTREE   Logon server share 
+SMB                      10.1.216.113    445    DC01             SYSVOL          READ            DISKTREE   Logon server share 
+SMB                      10.1.216.113    445    DC01             -Username-                    -Last PW Set-       -BadPW- -Description-                                               
+SMB                      10.1.216.113    445    DC01             Administrator                 2025-09-18 22:40:20 0       Built-in account for administering the computer/domain 
+SMB                      10.1.216.113    445    DC01             Guest                         <never>             0       Built-in account for guest access to the computer/domain 
+SMB                      10.1.216.113    445    DC01             krbtgt                        2025-09-21 02:51:44 0       Key Distribution Center Service Account 
+SMB                      10.1.216.113    445    DC01             Goro                          2025-09-21 15:00:31 0       Loyal to a fault 
+SMB                      10.1.216.113    445    DC01             alt.svc                       2025-09-21 15:07:42 0       Trapped for eternity 
+SMB                      10.1.216.113    445    DC01             Yorinobu                      2025-09-21 15:12:44 0        
+SMB                      10.1.216.113    445    DC01             Hanako                        2025-09-21 14:59:03 0       Waiting at embers 
+SMB                      10.1.216.113    445    DC01             Faraday                       2025-09-21 15:06:45 0        
+SMB                      10.1.216.113    445    DC01             Smasher                       2025-09-21 15:01:20 0        
+SMB                      10.1.216.113    445    DC01             Soulkiller.svc                2025-09-21 15:30:13 0       Certificate managment for soulkiller AI 
+SMB                      10.1.216.113    445    DC01             Hellman                       2025-09-21 15:04:19 0        
+SMB                      10.1.216.113    445    DC01             kei.svc                       2025-09-21 15:05:16 0       Trapped for eternity 
+SMB                      10.1.216.113    445    DC01             Silverhand.svc                2025-09-21 15:03:10 0       Trapped for eternity 
+SMB                      10.1.216.113    445    DC01             Oda                           2025-09-21 15:02:14 0        
+SMB                      10.1.216.113    445    DC01             the_emperor                   2025-11-06 17:19:03 0        
+SMB                      10.1.216.113    445    DC01             [*] Enumerated 15 local users: HACKSMARTER
+SMB                      10.1.216.113    445    DC01             [-] [REMOVED] Arg moved to the ldap protocol

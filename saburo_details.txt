@@ -1,0 +1,67 @@
+# extended LDIF
+#
+# LDAPv3
+# base <DC=hacksmarter,DC=local> with scope subtree
+# filter: (cn=Saburo*)
+# requesting: ALL
+#
+
+# Saburo Arasaka, Users, hacksmarter.local
+dn: CN=Saburo Arasaka,CN=Users,DC=hacksmarter,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Saburo Arasaka
+sn: Arasaka
+givenName: Saburo
+distinguishedName: CN=Saburo Arasaka,CN=Users,DC=hacksmarter,DC=local
+instanceType: 4
+whenCreated: 20250921145232.0Z
+whenChanged: 20251106172153.0Z
+displayName: Saburo Arasaka
+uSNCreated: 16492
+memberOf: CN=Domain Admins,CN=Users,DC=hacksmarter,DC=local
+uSNChanged: 32823
+name: Saburo Arasaka
+objectGUID:: lWGHQhYrwEGhachdl7lIqA==
+userAccountControl: 66048
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+badPasswordTime: 0
+lastLogoff: 0
+lastLogon: 134069231628071022
+pwdLastSet: 134069231437346390
+primaryGroupID: 513
+objectSid:: AQUAAAAAAAUVAAAAnocEvAKaH8cnOtajQQYAAA==
+adminCount: 1
+accountExpires: 9223372036854775807
+logonCount: 1
+sAMAccountName: the_emperor
+sAMAccountType: 805306368
+userPrincipalName: the_emperor@hacksmarter.local
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=hacksmarter,DC=local
+dSCorePropagationData: 20250921160702.0Z
+dSCorePropagationData: 16010101000000.0Z
+lastLogonTimestamp: 134069231590159142
+msDS-SupportedEncryptionTypes: 0
+
+# search reference
+ref: ldap://ForestDnsZones.hacksmarter.local/DC=ForestDnsZones,DC=hacksmarter,
+ DC=local
+
+# search reference
+ref: ldap://DomainDnsZones.hacksmarter.local/DC=DomainDnsZones,DC=hacksmarter,
+ DC=local
+
+# search reference
+ref: ldap://hacksmarter.local/CN=Configuration,DC=hacksmarter,DC=local
+
+# search result
+search: 2
+result: 0 Success
+
+# numResponses: 5
+# numEntries: 1
+# numReferences: 3
