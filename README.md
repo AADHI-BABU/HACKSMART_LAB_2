@@ -1,7 +1,4 @@
 # HACKSMART_LAB_2
-Sheri, njan README file-il ninte details (name and Medium link) include cheythu, complete aayi update cheyyam. Ellam sections-um, file references-um, commands-um, concepts-um ellam undu.
-
----
 
 # HackSmarter — Arasaka Lab Writeup (Assumed Breach to Domain Admin)
 
